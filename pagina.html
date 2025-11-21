@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <p id="ejercicio3">Texto original</p>
+    <button id="cambiarTexto">Cambiar texto</button>
+    <p id="ejercicio4">Texto original</p>
+    <button id="cambiarTextoAlternando">Cambiar texto</button>
+    <button id="modoOscuro">Modo Oscuro</button>
+    <button id="btnMenos">-</button>
+    <button id="btnMas">+</button>
+    <span id="valor">0</span>
+    <p id="mensaje"></p>
+    <input type="text" id="inputTexto" placeholder="Escribe algo">
+    <button id="btnAgregar">Agregar</button>
+    <button id="btnEliminar">Eliminar último</button>
+    <ul id="lista"></ul>
+    <form id="miFormulario">
+        <label>Nombre:</label><br>
+        <input type="text" id="nombre"><br>
+        <div id="errorNombre"></div><br>
+        <label>Correo:</label><br>
+        <input type="text" id="correo"><br>
+        <div id="errorCorreo"></div><br>
+        <button type="submit">Enviar</button>
+    </form>
+    <div id="principal">
+        <img id="imagenGrande" src="Imagen1.jpg" alt="Leon" width="300px">
+    </div>
+    <div id="miniaturas">
+        <img src="Imagen1.jpg" class="thumb" width="80">
+        <img src="Imagen2.jpg" class="thumb" width="80">
+    </div>
+    <button id="generarTabla">Generar Tabla</button>
+
+    <ul id="listaDelegada">
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+    </ul>
+
+    <div id="cuadrado" class="cuadro"></div>
+
+    <button id="btnMover">Mover</button>
+    <button id="btnReiniciar">Reiniciar</button>
+
+    <h2>CRUD de Usuarios</h2>
+
+    <form id="formUsuario">
+        <input type="text" id="nombreCRUD" placeholder="Nombre">
+        <input type="number" id="edad" placeholder="Edad">
+        <button type="submit">Agregar</button>
+    </form>
+
+    <table border="1" id="tablaUsuarios">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <p id="personaJSON"></p>
+    <p id="usuarioJSON"></p>
+    <input type="text" id="nombreUsuario" placeholder="Escribe tu nombre">
+    <button id="guardarBtn">Guardar</button>
+    <ul id="listaTareas"></ul>
+    <h2>Perfil</h2>
+
+    <form id="formPerfil">
+        <input type="text" id="nombre22" placeholder="Nombre"><br>
+        <input type="number" id="edad22" placeholder="Edad"><br>
+        <input type="text" id="pais" placeholder="País"><br>
+        <button type="submit">Guardar</button>
+    </form>
+
+    <h3>Perfil guardado:</h3>
+    <div id="perfilMostrado"></div>
+    <script src="java.js"></script>
+</body>
+
+</html>

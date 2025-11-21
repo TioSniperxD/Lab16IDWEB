@@ -1,0 +1,25 @@
+.oscuro{
+    background-color: black;
+    color: white;
+}
+.cuadro {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: relative;
+    transition: transform 1s;
+}
+.mover {
+    animation: moverDerecha 2s infinite alternate;
+}
+@keyframes moverDerecha {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(300px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
